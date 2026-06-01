@@ -5,6 +5,7 @@ public class CardPayment implements PaymentMethod {
       if (cardNumber == null || cardNumber.isEmpty()) {
         throw new IllegalArgumentException("cardNumber is invalid");
    }
+   this.cardNumber=cardNumber;
 }
    @Override
    public void pay(double amount){
